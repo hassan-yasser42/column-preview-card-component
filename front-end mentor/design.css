@@ -1,0 +1,82 @@
+/* font-family: "Lexend Deca", sans-serif;
+font-family: "Big Shoulders", sans-serif;  */
+
+* {
+    --global-margin: 15px;
+}
+
+body {
+    background-color: hsl(0, 0%, 95%);
+}
+
+.container {
+    width: fit-content;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 50px auto;
+}
+
+.Sedans,
+.SUVs,
+.Luxury {
+    width: 300px;
+    padding: 35px;
+    display: flex;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+    color: white;
+}
+
+.Sedans {
+    background-color: hsl(31, 77%, 52%);
+}
+
+.SUVs {
+    background-color: hsl(184, 100%, 22%);
+}
+
+.Luxury {
+    background-color: hsl(179, 100%, 13%);
+}
+
+img {
+    margin: var(--global-margin) 0px;
+}
+
+.title {
+    font-family: "Big Shoulders", sans-serif;
+    font-size: 40px;
+    width: 100%;
+    margin: var(--global-margin) 0px;
+    color: hsl(0, 0%, 95%);
+}
+
+.content {
+    font-family: "Lexend Deca", sans-serif;
+    font-size: 15px;
+    width: 100%;
+    margin: var(--global-margin) 0px 50px;
+    color: hsla(0, 0%, 100%, 0.75);
+}
+
+button {
+    width: 50%;
+    aspect-ratio: 1/0.33;
+    margin: var(--global-margin) 0px;
+    justify-self: start;
+    background-color: hsl(0, 0%, 95%);
+    border: none;
+    border-radius: 30px;
+}
+
+.Sedans button {
+    color: hsl(31, 77%, 52%);
+}
+
+.SUVs button {
+    color: hsl(184, 100%, 22%);
+}
+
+.Luxury button {
+    color: hsl(179, 100%, 13%);
+}
